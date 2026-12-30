@@ -1,0 +1,22 @@
+{
+  "unet": {
+    "params_total": 31037633,
+    "peak_vram_gb_bs8_416": 4.304,
+    "fps_352_amp": 33.8
+  },
+  "att_unet": {
+    "params_total": 34871725,
+    "peak_vram_gb_bs8_416": 6.064,
+    "fps_352_amp": 37.1
+  },
+  "unetpp": {
+    "params_total": 9159780,
+    "peak_vram_gb_bs8_416": 6.495,
+    "fps_352_amp": 39.9
+  },
+  "deeplabv3p": {
+    "params_total": 40347041,
+    "peak_vram_gb_bs8_416": 2.374,
+    "fps_352_amp": 72.2
+  }
+}

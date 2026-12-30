@@ -1,0 +1,40 @@
+{
+  "device": "cuda",
+  "variants": {
+    "baseline": {
+      "params_total": 25083844,
+      "params_backbone": 24849856,
+      "params_decoder": 233988,
+      "peak_vram_gb_bs8_416": 2.974,
+      "fps_352_amp": 33.5
+    },
+    "uniform_msf": {
+      "params_total": 25310660,
+      "params_backbone": 24849856,
+      "params_decoder": 460804,
+      "peak_vram_gb_bs8_416": 3.288,
+      "fps_352_amp": 27.6
+    },
+    "naive_asff": {
+      "params_total": 25319636,
+      "params_backbone": 24849856,
+      "params_decoder": 469780,
+      "peak_vram_gb_bs8_416": 3.369,
+      "fps_352_amp": 24.7
+    },
+    "ramf_rscaf": {
+      "params_total": 25410248,
+      "params_backbone": 24849856,
+      "params_decoder": 560392,
+      "peak_vram_gb_bs8_416": 3.342,
+      "fps_352_amp": 23.8
+    },
+    "ramf_full": {
+      "params_total": 25648526,
+      "params_backbone": 24849856,
+      "params_decoder": 798670,
+      "peak_vram_gb_bs8_416": 3.505,
+      "fps_352_amp": 20.9
+    }
+  }
+}
